@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cosmic-energy-webhook
+    env: node
+    buildCommand: npm install
+    startCommand: node webhook.js
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: GAME_URL
+        sync: false
+      - key: PORT
+        value: 3000
+    healthCheckPath: /

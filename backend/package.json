@@ -1,0 +1,22 @@
+{
+  "name": "cosmic-energy-harvester-webhook",
+  "version": "1.0.0",
+  "description": "Webhook server for Cosmic Energy Harvester Telegram Mini App",
+  "main": "webhook.js",
+  "scripts": {
+    "start": "node webhook.js",
+    "dev": "nodemon webhook.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
